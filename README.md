@@ -3,8 +3,9 @@
 Bu proje, **JSONPlaceholder** verilerini kullanarak **Users** ve **Posts** için listeleme ve **CRUD** (Create / Read / Update / Delete) işlemlerini gösteren basit bir örnektir.  
 Ayrıca `userId` üzerinden **Posts → Users ilişkisini** UI’da kullanıcı adını göstererek ve kullanıcı filtresi ile vurgular.
 
-> Canlı Demo: `http://localhost:5173/` (Vercel/Netlify’e deploy edince burayı linkle güncelle)  
-> Kaynak Kod: `https://github.com/<kullanici-adin>/<repo-adi>` (kendi repo adresinle değiştir)
+> Canlı Demo: `http://localhost:5173/`   
+> Kaynak Kod: `https://github.com/slnturk/mini-crud-react-vite
+`
 
 ---
 
